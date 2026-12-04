@@ -1,0 +1,16 @@
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Local secrets
+.env
+.env.*
+!.env.example
+credentials/
+service-account*.json
+*-key.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
